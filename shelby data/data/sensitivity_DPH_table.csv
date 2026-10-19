@@ -1,0 +1,25 @@
+weight_set,scenario,day_type,D_t_mean,affected_pop,DPH_person_hours
+Empirical (Leahy-Tol 2011),"S1 (urban core, zn=1)",Weekday,46.08204809286898,552986,6115854.5872039795
+Empirical (Leahy-Tol 2011),"S1 (urban core, zn=1)",Weekend,37.35018325617283,552986,4956990.825143518
+Empirical (Leahy-Tol 2011),"S2 (urban ring, zn=1+2)",Weekday,46.08204809286898,807325,8928765.474378109
+Empirical (Leahy-Tol 2011),"S2 (urban ring, zn=1+2)",Weekend,37.35018325617283,807325,7236896.807349536
+Empirical (Leahy-Tol 2011),"S3 (rural fringe, zn=3-6)",Weekday,46.08204809286898,122421,1353938.4982985072
+Empirical (Leahy-Tol 2011),"S3 (rural fringe, zn=3-6)",Weekend,37.35018325617283,122421,1097387.228256944
+Empirical (Leahy-Tol 2011),"S4 (countwide, all)",Weekday,46.08204809286898,929746,10282703.972676616
+Empirical (Leahy-Tol 2011),"S4 (countwide, all)",Weekend,37.35018325617283,929746,8334284.035606479
+Prior (original),"S1 (urban core, zn=1)",Weekday,59.61826285240465,552986,7912335.528407961
+Prior (original),"S1 (urban core, zn=1)",Weekend,55.49281442901235,552986,7364819.875162038
+Prior (original),"S2 (urban ring, zn=1+2)",Weekday,59.61826285240465,807325,11551515.373756219
+Prior (original),"S2 (urban ring, zn=1+2)",Weekend,55.49281442901235,807325,10752176.738136575
+Prior (original),"S3 (rural fringe, zn=3-6)",Weekday,59.61826285240465,122421,1751646.565597015
+Prior (original),"S3 (rural fringe, zn=3-6)",Weekend,55.49281442901235,122421,1630436.6004513889
+Prior (original),"S4 (countwide, all)",Weekday,59.61826285240465,929746,13303161.939353233
+Prior (original),"S4 (countwide, all)",Weekend,55.49281442901235,929746,12382613.338587964
+Extreme (work-only),"S1 (urban core, zn=1)",Weekday,17.845149253731343,552986,2368348.249253731
+Extreme (work-only),"S1 (urban core, zn=1)",Weekend,3.1597222222222214,552986,419347.71666666656
+Extreme (work-only),"S2 (urban ring, zn=1+2)",Weekday,17.845149253731343,807325,3457640.4291044776
+Extreme (work-only),"S2 (urban ring, zn=1+2)",Weekend,3.1597222222222214,807325,612221.4583333331
+Extreme (work-only),"S3 (rural fringe, zn=3-6)",Weekday,17.845149253731343,122421,524309.0440298507
+Extreme (work-only),"S3 (rural fringe, zn=3-6)",Weekend,3.1597222222222214,122421,92835.92499999999
+Extreme (work-only),"S4 (countwide, all)",Weekday,17.845149253731343,929746,3981949.473134328
+Extreme (work-only),"S4 (countwide, all)",Weekend,3.1597222222222214,929746,705057.3833333332
